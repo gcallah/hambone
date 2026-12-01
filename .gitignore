@@ -7,3 +7,4 @@ book.md
 .superset/config.local.json
 _site/
 __pycache__/
+agents.md
