@@ -1,3 +1,4 @@
+GIT_BRANCH = main
 include $(INI_HOME)/common.mk
 
 export CHAP_DIR = chaps
@@ -9,10 +10,6 @@ html:
 	bin/site
 
 web: html github
-
-github:
-	-git commit -a
-	git push origin main
 
 book.md: $(CHAP_DIR)/*.md
 	cat $^ > $@
