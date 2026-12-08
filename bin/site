@@ -40,7 +40,9 @@ render() {   # render in.md out.html root [pandoc -V/-M options...]
         -V root="$root" "$@" -o "$html"
 }
 
-title() { sed -n '1s/^# *//p' "$1"; }                    # "I. Up on the Roof"
+title() {   # the first line, without "# " or link markup
+    sed -n -E '1{s/^# *//;s/\[([^]]*)\](\[[^]]*\]|\([^)]*\))/\1/g;p;}' "$1"
+}                                       # "I. Up on the Roof"
 num()   { title "$1" | sed -n 's/^\([IVXLC]*\)[.:].*/\1/p'; }   # "I"
 short() { title "$1" | sed 's/^[IVXLC]*[.:] *//'; }      # "Up on the Roof"
 
