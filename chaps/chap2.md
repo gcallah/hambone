@@ -116,7 +116,7 @@ mess."
 Claude told them "Boys, you done good. You all come by Elsie's tonight,
 and the drinks are on me."
 
-Corny and Claude both mumbled their thanks and left.
+Corny and Clarence both mumbled their thanks and left.
 
 "All right Winnie, whachoo got for me?"
 
@@ -250,7 +250,7 @@ Thaddeus said, "Yo, Hampton, we been looking all over town for you."
 Alastair looked at Winthrop and said, "Hey Winthrop, we gotta have a word with
 our boy here. You alright leaving us alone for a bit?"
 
-"Sure nuff." Winhtrop leaned in close to Alastair, whispering, "He gone a bit
+"Sure nuff." Winthrop leaned in close to Alastair, whispering, "He gone a bit
 crazy. But be careful: he crazy like a fox." He then walked out of the office.
 
 Thaddeus and Alastair remained standing in front of Hampton. He asked them,
