@@ -110,7 +110,7 @@ saying.
 "Y'all know, I love the boy like he were my own son, but comes a time when a
 physician gotta cut off a cancerous limb to save the rest of the body."
 
-Thadeus asked, "So what you want us to do?"
+Thaddeus asked, "So what you want us to do?"
 
 "Imma take the rap for shooting Winthrop. I already told the sheriff it was me
 who done it, cause I thought he was that burglar who been operating round here
@@ -375,8 +375,8 @@ Ambrose nodded, released Claude's hand, turned, and left the office.
 Once Hampton had walked out of the forest, he began hitchhiking towards
 Columbia. His final ride was from a fellow delivering a fiddle to Bill's
 Pickin' Parlor in West Columbia. Since that was only a few blocks from
-the Congaree River, which separated West Columbia from Columbia.
-destination, he walked from Bill's across the Gervais Street bridge
+the Congaree River, which separated West Columbia from Columbia, he walked
+from Bill's across the Gervais Street bridge
 and into Columbia itself.
 
 After he crossed the bridge, he took out his cell phone and called Hiram. After
@@ -465,7 +465,7 @@ do?"
 whole congregation, and get him to admit he killed my daddy. At least I can
 save my mama from marryin' him. Then, I don't care what's gonna happen to me."
 
-Hiram felt silent until they reached the door to his building. He unlocked it,
+Hiram fell silent until they reached the door to his building. He unlocked it,
 and then turn to Hampton and said, "I gonna do what I can to help you, but I
 wonder if you really thought this through?"
 
@@ -493,7 +493,7 @@ what they were doing and stared at her. Agnes came out from behind the bar and
 put her hands on Camellia's shoulders. "Boo, you don't look so good. Why you
 don't come sit down in the corner?"
 
-Camilla pushed her away and staggered up to the bar. "I think I need a
+Camellia pushed her away and staggered up to the bar. "I think I need a
 whiskey."
 
 Ambrose got up from his table and walked over to where his sister stood. "Hey
