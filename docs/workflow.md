@@ -26,6 +26,10 @@ header of each script in `bin/`; they are not repeated here.
 - Before pushing a site change: `python3 -m unittest discover bin/tests` and
   `make html`.
 
+## Links to the author's other novels
+
+See `docs/links.md` before adding or changing a link to PUCK or Model Wars.
+
 ## Recording how work is done
 
 The author wants every pattern and process Claude uses here written down, in
