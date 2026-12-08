@@ -471,6 +471,18 @@ wonder if you really thought this through?"
 
 Hampton replied, "Yeah, I been wonderin' the exact same thing."
 
+Inside, Hampton dropped his backpack by the door and sank onto Hiram's couch.
+On the coffee table, among the empty beer cans and an ashtray, lay a battered
+paperback. He picked it up and squinted at the cover.
+
+"[*PUCK*][puck]? What kinda book is this?"
+
+Hiram took it out of his hands and tossed it back onto the table. "Some weird
+shit, man. Dude in my philosophy class lent it to me. I done read it three
+times, and I still couldn't tell you what happen in it."
+
+Hampton leaned back and closed his eyes. "Sound like my week."
+
 ## 6.
 
 Ambrose was in Elsie's, drinking with his friends Homer and Isaiah. His anger
@@ -590,3 +602,4 @@ resumed sobbing.
 [mw-whats-going-on]: https://gcallah.github.io/ModelWarsPublic/chapters/07-whats-going-on.html
 [puck-petard]: https://gcallah.github.io/PUCK/pages/gloss-unbudging-pet-guards.html
 [mw-playlist]: https://gcallah.github.io/ModelWarsPublic/chapters/07-whats-going-on.html#meridian-morning-bulletin-2-february-2035
+[puck]: https://gcallah.github.io/PUCK/
