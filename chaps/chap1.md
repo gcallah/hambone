@@ -48,7 +48,7 @@ They been wanna move in on Will a long time now."
 nearby, Finland. Some people say this was a bit of humor on the part of The
 South Carolina Railroad Company, which had built the rail line through the
 area: someone there had thought it funny to name stops in this hot, humid,
-swampy, and, at that time, malaria-infested country after cold Scandavian
+swampy, and, at that time, malaria-infested country after cold Scandinavian
 lands.)
 
 "Man, it don't make no sense to underestimate them. That Forrest, he mean."
@@ -186,7 +186,7 @@ but my boy needs me."
 
 While Claude's party had been proceeding in the center of the barroom,
 Camellia, a lanky young woman with a short-cropped afro, several piercings, and
-a multitude of colorful tatoos, was seated at the bar itself, drinking a glass
+a multitude of colorful tattoos, was seated at the bar itself, drinking a glass
 of Johnny Walker Black. Ambrose got up from the party table just after Hampton
 did, and beckoned Camellia, who was his sister, to join him in the back of the
 barroom.
