@@ -50,13 +50,13 @@ in PUCK and in Model Wars too.
 | | ch3 title | MW 7's playlist, "I Heard It Through the Grapevine" |
 | | ch4 title | MW 7, "What's Going On" |
 | | ch4 "Bob Marley" | MW 7's playlist, "Pimper's Paradise" |
-| | ch4 *PUCK* on Hiram's coffee table | PUCK's home page |
 | | ch5 "Jerry festival" | PUCK ep-s2-p030-034, "Stella Blue" |
 | Joyce's "The Dead" | ch5 "snow-laden fir trees" | PUCK ch04-s3-p000-001, the snowfall |
 | Shakespeare in the margins | ch5 "lack of mercy ain't strained" | MW 7, "The quality of mercy is not strained" |
 | | ch5 "A spot of blood" | MW 16, "What's done is done" |
 | | ch5 "This cell is *very* dark." | MW 11, "If music be the food of love" |
 | | ch5 "Professor Calliban" | MW 11, "the isle is full of noises" |
+| The books themselves | ch4 *PUCK* on Hiram's coffee table | PUCK's home page |
 
 PUCK gathers the Hamlet cluster in a hub, Elsinore (`hubs/elsinore.md` in the
 PUCK repo, `pages/hub-elsinore.html` on its site).
