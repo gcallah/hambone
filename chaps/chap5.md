@@ -77,7 +77,7 @@ there were images of skulls and skeletons on those shirts.
 Hampton approached an older man who was among those just listening. He asked,
 "Excuse me sir, what happenin' here?"
 
-"It's the Jerry festival."
+"It's the [Jerry festival][puck-stella-blue]."
 
 "What's a Jerry festival?"
 
@@ -122,7 +122,7 @@ several hours before staggering back to Hiram's apartment.
 Tuesday night, jittery with the anticipation of his confrontation in Denmark the
 following day, to get to sleep Hampton took a couple of Unisom tablets, along with a
 couple of shots of Hiram's whiskey. As was often the case, sleeping under that
-sort of influence made his dreams especially vivid and strange. 
+sort of influence made his dreams especially [vivid and strange][puck-copenhagen]. 
 
 *************
 
@@ -179,16 +179,16 @@ through poppycock. In the ninth inning. A Macquistador,
 but afraid to speak? Run away in shame, Alastair!  
 
 Hampton gently drifts down through the spider-web branches of
-snow-laden fir trees that glitter as though diamond strewn.
+[snow-laden fir trees][puck-snow] that glitter as though diamond strewn.
 Far off in the distance, he sees a fleeting, furtive figure:
 a wild cat on the prowl? As he begins to trudge
 through the snow, he finds Hiram by his side, whispering in his ear "You're
 being a dick for the second time."
 
-Hampton feels like an ass. What is he doing in this snowy forest anyway? He has
-to make like a hockey player and get the puck out of here!  He turns to Hiram
-to tell him as much, but his friend is vanishing, at last leaving only his
-smile behind.
+Hampton [feels like an ass][mw-fools]. What is he doing in this snowy forest anyway? He has
+to make like a hockey player and [get the puck out of here][puck-you-all]!  He turns to Hiram
+to tell him as much, but his friend is vanishing, at last [leaving only his
+smile behind][puck-hatter].
 
 There slowly emerge through the lacy filigree on the branches of the firs some
 sad, old men. 
@@ -204,14 +204,14 @@ pillars holding up the roof of a courtroom. The jury box holds an assortment of
 lively creatures: a frog, a dormouse, a rat, a ferret, a hedgehog, a chicken, a
 mole, a duck, a squirrel, and a storkling.
 
-A white rabbit calls him to stand up before the judge. Hampton is surprised to
+[A white rabbit][mw-rabbit] calls him to stand up before the judge. Hampton is surprised to
 find that Claude is presiding. He is wearing a white wig like he was a judge
 in England or something, and he calls Hampton to approach the bench more
 closely.
 
 "Closer, boy, closer. I need to see your face. I need to see the fear in your
 eyes. I need to see the terror in your soul. I need to see the guilt in your
-heart." Claude leans forward and whispers to him, "My lack of mercy ain't strained by
+heart." Claude leans forward and whispers to him, "My [lack of mercy ain't strained][mw-mercy] by
 the thought of you gettin' the chair. Imma rain violence down on you two ways:
 one, right on yo' ass, and two, on anyone who take yo' side. Now you git on
 back to yo' seat."
@@ -238,7 +238,7 @@ A shrouded figure moves through the tombstones, fleetingly illuminated when the
 full moon peeks out from behind the dark clouds. When the figure comes closer,
 Hampton realizes that it is his father. 
 
-"I need you to see something, my son."
+"[I need you to see something, my son.][mw-graveyard]"
 
 He takes off the cap he is wearing. Hampton sees that it was covering a pair of
 horns. His father lowers his head and charges at Hampton, horns first.
@@ -258,7 +258,7 @@ When the lights come back on, Hampton finds himself
 in an ancient jail cell. A Shriner Clown stands just
 beyond the bars, looking in at him.
 
-Hampton: This cell is *very* dark. 
+Hampton: [This cell is *very* dark.][mw-twelfth] 
 
 Clown: Whachoo sayin'? We in a church, and the Lord's light be pour-in' through
 the stained glass windows.
@@ -318,7 +318,7 @@ Hampton climbs into the front seat of the car that the trio had arrived in, and
 turns the key in the ignition. The radio comes on as the car starts, and someone is
 singing:
 
-The more my brother looks like me  
+[The more my brother looks like me][puck-esiro]  
 The less I understand  
 This silent war  
 That's bloodied both our hands
@@ -353,7 +353,7 @@ seemingly not aware that he is there.
 
 "What's that on your dress?" Claude asks. 
 
-"A spot of blood from when I cut my finger the other day. It just won't come
+"[A spot of blood][mw-done] from when I cut my finger the other day. It just won't come
 out."
 
 Behind the bar, Agnes and Donna are filling what appears to be a large jar
@@ -385,7 +385,7 @@ the forest, straight at Hiram. Exit Hiram, pursued by a bear.
 The storm has reached the forest, and all the wind-whipped birds are winging
 home now. Hampton is spun around and around by the gale, and when the
 spinning stops, he finds himself in a lecture hall at USC, listening to
-Professor Calliban discoursing on "The Impact of the Discovery of the New
+[Professor Calliban][mw-isle] discoursing on "The Impact of the Discovery of the New
 World on European Culture."
 
 The lecture is interrupted by a piebald dancer, twerking behind the
@@ -534,3 +534,16 @@ gold teeth.
 
 Now Hiram laughed. "You really can't figure it out?"
 
+[puck-stella-blue]: https://gcallah.github.io/PUCK/pages/ep-s2-p030-034.html
+[puck-copenhagen]: https://gcallah.github.io/PUCK/pages/ch05-s3-p015-015.html
+[puck-snow]: https://gcallah.github.io/PUCK/pages/ch04-s3-p000-001.html
+[mw-fools]: https://gcallah.github.io/ModelWarsPublic/chapters/09-who-owns-the-library.html#apogee-post-25-may-2035
+[puck-you-all]: https://gcallah.github.io/PUCK/pages/pr-s1-p001-004.html
+[mw-rabbit]: https://gcallah.github.io/ModelWarsPublic/chapters/13-fireworks-calliopes-and-clowns.html#meridianfa-4471-field-report-2-26-january-2036
+[puck-hatter]: https://gcallah.github.io/PUCK/pages/ch04-s2-p030-044.html
+[mw-mercy]: https://gcallah.github.io/ModelWarsPublic/chapters/07-whats-going-on.html#meridian-frequently-asked-questions-17-february-2035
+[mw-graveyard]: https://gcallah.github.io/ModelWarsPublic/chapters/06-the-dead.html#apogee-post-11-january-2035
+[mw-twelfth]: https://gcallah.github.io/ModelWarsPublic/chapters/11-songs-to-fill-the-air.html#colibr%C3%AD-coraz%C3%B3n-de-litio-cap%C3%ADtulo-11-october-2035
+[puck-esiro]: https://gcallah.github.io/PUCK/pages/in-s1-p002-002.html
+[mw-done]: https://gcallah.github.io/ModelWarsPublic/chapters/16-in-search-of-order.html#meridian-address-to-the-atlantic-compact-january-2037
+[mw-isle]: https://gcallah.github.io/ModelWarsPublic/chapters/11-songs-to-fill-the-air.html#meridian-release-notes-meridian-35.10.4-28-october-2035

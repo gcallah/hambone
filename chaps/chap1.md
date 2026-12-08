@@ -23,7 +23,7 @@ most popular bar, Elsie's.
 
 But there were rumors, rumors that his real money came from controlling the
 area's drug supply: mainly weed, coke, and oxy. So when he died from snorting
-what was apparently some tainted coke, there were more rumors: maybe he had
+what was apparently some [tainted coke][mw-zima], there were more rumors: maybe he had
 been poisoned.
 
 And on a cool February night, up on the roof of Elsie's on South Magnolia
@@ -301,7 +301,7 @@ whispered, "What he did to yo daddy weren't right."
 "Who? What who did?"
 
 "Son, yo Uncle Claude, he ain't straight. You mark my words, it was him that
-did in ole Will. He poisoned his drugs."
+did in ole Will. [He poisoned his drugs.][puck-spiked]"
 
 "Watchoo sayin'?"
 
@@ -342,3 +342,5 @@ the west grew a deeper shade of black, punctuated by brilliant zigzags of
 lightning. The crew on the roof scrambled back down into the bar just before a
 torrent of rain engulfed Denmark.
 
+[mw-zima]: https://gcallah.github.io/ModelWarsPublic/chapters/05-murder-must-advertise.html#sobor-notice-to-pharmacies-of-the-atlantic-compact-december-2034
+[puck-spiked]: https://gcallah.github.io/PUCK/pages/ch08-s2-p013-015.html

@@ -1,4 +1,4 @@
-# III. I Heard It Through the Grapevine
+# III. [I Heard It Through the Grapevine][mw-playlist]
 
 ## 1.
 
@@ -157,7 +157,7 @@ it."
 
 Norbert began reading aloud:
 
-"Cain so jealous of his closest kin   
+"[Cain so jealous of his closest kin][mw-keeper]   
 Killed him dead, then the Lord come round
 He said, 'Abel's blood calls out your sin   
 Cain, you cursed now from the ground.'"
@@ -207,7 +207,7 @@ and many of them sported fancy hats. One woman looked like she had dressed
 herself as Haile Selassie for a costume party, with the addition of a multitude
 of imitation gems applied to the imperial jacket and hat.
 
-Hampton continued: "But I ain't sure yet, so I devised a little test for
+Hampton continued: "But I ain't sure yet, so I devised [a little test][mw-play] for
 tonight."
 
 "A test?"
@@ -307,7 +307,7 @@ us hear some songs praisin' our savior"
 The Spiritual Gospel Singers took up their instruments and microphones. They
 began their program with "God is Still in Charge," followed by "Mississippi
 Poor Boy." Then Norbert addressed the crowd. "Now we gonna introduce a brand
-new song wrote especially for this occasion."
+[new song wrote especially for this occasion][puck-dumb-show]."
 
 As they performed Hampton's song, he carefully watched his uncle. The third
 time the group paused the instrumental music and sang the key line,
@@ -591,3 +591,7 @@ terrible accident up at Gertie's place. Can you come over right now?"
 He put his phone back in his pocket, and said to Gertie, "Everything gonna be
 all right."
 
+[mw-playlist]: https://gcallah.github.io/ModelWarsPublic/chapters/07-whats-going-on.html#meridian-morning-bulletin-2-february-2035
+[mw-keeper]: https://gcallah.github.io/ModelWarsPublic/chapters/16-in-search-of-order.html#meridian-address-to-the-atlantic-compact-january-2037
+[mw-play]: https://gcallah.github.io/ModelWarsPublic/chapters/15-she-feels-as-if-shes-in-a-play.html#sutradhar-the-night-market-a-play-in-one-act-late-2036
+[puck-dumb-show]: https://gcallah.github.io/PUCK/pages/ch04-s5-p021-021.html

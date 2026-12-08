@@ -1,4 +1,4 @@
-# IV. What's Goin' On?
+# IV. [What's Goin' On?][mw-whats-going-on]
 
 ## 1.
 
@@ -282,7 +282,7 @@ my brothers," as he rummaged through his backpack.
 
 Alastair asked, "Why you be sayin' goodbye now?"
 
-"Cause I sendin' you two on a trip to visit Winthrop." With that he lifted his
+"Cause I sendin' you two [on a trip to visit Winthrop][puck-petard]." With that he lifted his
 pistol out of his backpack, and quickly shot both of his friends in the head,
 sending their brains splattering over the windshield.
 
@@ -448,7 +448,7 @@ should somebody else put you on trial."
 
 They had reached the corner of Harden and College Street. Hiram pointed ahead,
 and said, "See that wall with the giant painting on it, the one with
-Bob Marley having a starin' contest with a lion? My apartment is just past that."
+[Bob Marley][mw-playlist] having a starin' contest with a lion? My apartment is just past that."
 
 They walked for a moment in silence, and then Hiram asked, "So what you gonna
 do?"
@@ -587,4 +587,6 @@ gotta report a death."
 Then he slumped back down to the floor, and buried his head in his arms, and
 resumed sobbing.
 
-
+[mw-whats-going-on]: https://gcallah.github.io/ModelWarsPublic/chapters/07-whats-going-on.html
+[puck-petard]: https://gcallah.github.io/PUCK/pages/gloss-unbudging-pet-guards.html
+[mw-playlist]: https://gcallah.github.io/ModelWarsPublic/chapters/07-whats-going-on.html#meridian-morning-bulletin-2-february-2035

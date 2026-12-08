@@ -1,4 +1,4 @@
-# II. The Tears of a Clown
+# II. [The Tears of a Clown][mw-clowns]
 
 ## 1.
 
@@ -130,7 +130,7 @@ you should get to the point sometime today."
 
 "The point is exactly what I'm getting to, and I don't mean to delay getting
 there one little bit longer. Because in dealins with such important folk as y'all,
-a man gotta be brief. And I could go on and on sayin' nothin' with a whole lot
+[a man gotta be brief.][mw-brevity] And I could go on and on sayin' nothin' with a whole lot
 of words, but that ain't my way."
 
 Claude put his head in his hand for a moment, then looked up at Winthrop and
@@ -339,7 +339,7 @@ program."
 
 "You know, we don't perform no secular music, OK?"
 
-"This gonna be a Bible-based song. It gonna be about Cain and Abel."
+"This gonna be a Bible-based song. It gonna be about [Cain and Abel][puck-cainines]."
 
 "Well that sounds just fine then. The program start at seven PM tonight --
 though of course that seven CPT -- and we gonna be setting up by around six. So
@@ -352,3 +352,6 @@ Hampton and Norbert both rose from their seats and shook hands. As they walked
 out of the office and onto the sunlit sidewalk, Norbert said, "Tell your uncle
 Claude we over at the church by six."
 
+[mw-clowns]: https://gcallah.github.io/ModelWarsPublic/chapters/13-fireworks-calliopes-and-clowns.html
+[mw-brevity]: https://gcallah.github.io/ModelWarsPublic/chapters/01-the-tower-of-babel.html#meridian-video-of-keynote-address-to-the-atlantic-compact-excerpt-14-march-2034
+[puck-cainines]: https://gcallah.github.io/PUCK/pages/ch08-s1-p001-002.html
