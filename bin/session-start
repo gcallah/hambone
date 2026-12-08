@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# session-start: report where a work session on hambone stands.
+#
+# usage: session-start
+#
+# Reports: which checkout and branch we are in (work belongs in the main
+# checkout, on main; see docs/workflow.md), how main compares with origin,
+# uncommitted changes, the tools the site build needs, and the health of
+# this project's Claude session-history folders. It repairs only one thing:
+# a history folder whose link points at a missing folder gets that folder
+# created, so sessions are saved again. It never pulls or commits.
+set -uo pipefail
+
+here=$(git rev-parse --show-toplevel 2>/dev/null) || {
+    echo "not in a git checkout"; exit 1; }
+# The main checkout is the first entry in the worktree list.
+main=$(git worktree list --porcelain | sed -n '1s/^worktree //p')
+branch=$(git -C "$here" branch --show-current)
+
+echo "checkout: $here (branch ${branch:-detached})"
+if [ "$here" != "$main" ]; then
+    echo "  NOTE: this is a worktree; edit in the main checkout: $main"
+fi
+
+git -C "$main" fetch -q origin main 2>/dev/null ||
+    echo "  could not fetch origin"
+counts=$(git -C "$main" rev-list --left-right --count main...origin/main)
+ahead=${counts%%[[:space:]]*}
+behind=${counts##*[[:space:]]}
+echo "main: $ahead ahead, $behind behind origin/main" \
+     "(branch in main checkout: $(git -C "$main" branch --show-current))"
+[ "$behind" -gt 0 ] && echo "  run: git -C $main pull"
+dirty=$(git -C "$main" status --short)
+[ -n "$dirty" ] && printf 'uncommitted in main checkout:\n%s\n' "$dirty"
+
+for tool in pandoc python3; do
+    command -v "$tool" >/dev/null || echo "missing tool: $tool"
+done
+
+# Claude names a project's history folder after its path, with "/" and "."
+# turned into "-".
+projects=$HOME/.claude/projects
+for dir in "$main" "$here"; do
+    name=$(printf '%s' "$dir" | tr '/.' '--')
+    link=$projects/$name
+    if [ -L "$link" ]; then
+        target=$(readlink "$link")
+        case $target in /*) ;; *) target=$projects/$target ;; esac
+        if [ ! -e "$target" ]; then
+            mkdir -p -- "$target" &&
+                echo "history: repaired broken link $name"
+        fi
+    fi
+done
+
+settings=$HOME/.claude/settings.json
+days=$(python3 -I -c '
+import json, sys
+print(json.load(open(sys.argv[1])).get("cleanupPeriodDays", 30))
+' "$settings" 2>/dev/null || echo 30)
+echo "history kept for $days days"
+[ "$days" -lt 365 ] &&
+    echo "  NOTE: author asked for 365 (cleanupPeriodDays in $settings)"
+exit 0
